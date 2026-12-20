@@ -6,14 +6,15 @@
 int main()
 {
     std::cout << "Hello World!\n";
-    powf grid;
-
-    // přidej dva zdroje (kolik každý dává?)
-    // přidej pět lamp (kolik každá bere?)
-    // vypiš stav
-
-    // odeber jeden zdroj
-    // vypiš stav — teď by měly blikat
+    PowerGrid grid;
+    grid.addSource("Source1", 20);
+    grid.addSource("Source2", 20);
+    grid.addLamp("Lamp1", 5);
+    grid.addLamp("Lamp2", 25);
+    grid.addLamp("Lamp3", 15);
+    grid.printStatus();
+    // odeber zdroj
+    grid.printStatus();
 
     return 0;
 }
